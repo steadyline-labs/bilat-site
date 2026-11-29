@@ -820,7 +820,7 @@ details[open]>summary .gx-chev{transform:rotate(-135deg);margin-top:6px}
 .k-map{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;align-items:center;margin:0 0 28px}
 .k-map img{width:100%;height:auto;border-radius:18px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
 .k-reg{display:grid;gap:12px;list-style:none;margin:0;padding:0}
-.k-reg li{display:grid;grid-template-columns:minmax(0,200px) auto;gap:12px;align-items:center;font:700 15px/1 'Figtree',sans-serif}
+.k-reg li{display:block}.k-reg img{width:100%;max-width:240px;height:auto;border-radius:14px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
 .clips.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px}
 .clips.two .clip:nth-child(3){grid-column:auto;max-width:none}
-@media (max-width:640px){.k-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.k-map{grid-template-columns:1fr}.k-map figure{max-width:260px;margin:0 auto}.k-reg li{grid-template-columns:minmax(0,160px) auto}}
+@media (max-width:640px){.k-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.k-map{grid-template-columns:1fr}.k-map figure{max-width:260px;margin:0 auto}}
