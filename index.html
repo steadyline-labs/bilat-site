@@ -62,7 +62,7 @@
       "gamePlatform": ["Android", "iOS"],
       "playMode": "SinglePlayer",
       "image": "https://bilat.app/img/og.jpg",
-      "screenshot": ["https://bilat.app/img/ok-meydani/okm-1-sabit-hedefler.webp", "https://bilat.app/img/menu-b.webp", "https://bilat.app/img/aim-b.webp", "https://bilat.app/img/yeni/gunluk-hediye.webp", "https://bilat.app/img/yeni/magaza.webp", "https://bilat.app/img/yeni/yol-bilgi.webp", "https://bilat.app/img/yeni/hava-yagmur.webp", "https://bilat.app/img/question-b.webp", "https://bilat.app/img/category-b.webp", "https://bilat.app/img/leaderboard-b.webp"],
+      "screenshot": ["https://bilat.app/img/ok-meydani/okm-1-sabit-hedefler.webp", "https://bilat.app/img/menu-b.webp", "https://bilat.app/img/aim-b.webp", "https://bilat.app/img/yeni/gunluk-hediye.webp", "https://bilat.app/img/yeni/magaza.webp", "https://bilat.app/img/yeni/yol-bilgi.webp", "https://bilat.app/img/yeni/hava-yagmur.webp", "https://bilat.app/img/kusatma/burc-yikiliyor.webp", "https://bilat.app/img/kusatma/harita-sis.webp", "https://bilat.app/img/question-b.webp", "https://bilat.app/img/category-b.webp", "https://bilat.app/img/leaderboard-b.webp"],
       "installUrl": "https://play.google.com/store/apps/details?id=com.steadylinelabs.bilat",
       "sameAs": ["https://play.google.com/store/apps/details?id=com.steadylinelabs.bilat", "https://apps.apple.com/tr/app/bil-at-bilgi-yar%C4%B1%C5%9Fmas%C4%B1/id6821452285"],
       "author": {"@id": "https://steadylinelabs.com/#organization"},
@@ -86,7 +86,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261113a">
+<link rel="stylesheet" href="style.css?v=20261130a">
 <script src="tema.js?v=20261028c"></script>
 </head>
 <body>
@@ -139,7 +139,7 @@
   </div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="new-pill" href="#yeni"><b>Yenilikler 1.4.7</b> Alp ve Banu geldi</a>
+      <a class="new-pill" href="#yeni"><b>Yenilikler 1.6.1</b> Kuşatma artık görüntülü</a>
       <h1>Oku at, dilimi vur, soruyu bil.</h1>
       <p class="lead">İki mod, tek oyun: dönen tahtaya ok atıp soru bildiğin <b>Bil At</b> ve bozkırda 3D okçuluk <b>Ok Meydanı</b>.</p>
       <ul class="mode-chips">
@@ -218,44 +218,50 @@
   <section id="yeni" class="y-sec">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Yenilikler 1.4.7</span>
-        <h2>Alp mı, Banu mu?</h2>
-        <p>Okçunu Profil'den seç. Yeni Ok Meydanı'nda bölüm haritası, sandıklar, usta karşılaşmaları ve yay güçlendirme seni bekliyor. Yanında günlük görevler, hediyeler, unvanlar, mağaza ve şehrinin havası geldi.</p>
+        <span class="eyebrow">Yenilikler 1.6.1</span>
+        <h2>Kuşatma artık görüntülü</h2>
+        <p>Burç hasar alıyor, yıkılıyor, sikkeler uçuyor. Kaleyi düşürünce Alp ya da Banu sahnede. Hikâyeyi yazı değil görüntü anlatıyor.</p>
       </div>
       <ul class="y-chips" aria-label="Yeni sürümde neler var">
+        <li><a class="is-orange" href="#kusatma">Burç yıkımı</a></li>
+        <li><a class="is-green" href="#kusatma">Harita ve sis</a></li>
+        <li><a class="is-pink" href="#kale-dusus">Kale zaferi</a></li>
+        <li><a class="is-blue" href="#kusatma">Ok ucu</a></li>
+        <li><a class="is-purple" href="#kusatma">Günlük sandık</a></li>
         <li><a class="is-blue" href="#alp-banu">Alp ve Banu</a></li>
-        <li><a class="is-green" href="#meydan">Ok Meydanı</a></li>
-        <li><a class="is-orange" href="#her-gun">Görevler</a></li>
-        <li><a class="is-pink" href="#her-gun">Günlük hediye</a></li>
-        <li><a class="is-purple" href="#unvanlar">Unvanlar</a></li>
-        <li><a class="is-purple" href="#magaza">Mağaza</a></li>
-        <li><a class="is-blue" href="#hava">Şehir havası</a></li>
       </ul>
 
-      <div class="y-news" style="margin:24px 0 8px">
-        <img src="img/yeni/ok-meydani-isabet.webp" width="1200" height="540" loading="lazy" decoding="async" alt="Ok Meydanı: ok hedefe saplanıyor, +30 puan" style="display:block;width:100%;max-width:720px;height:auto;border-radius:16px;margin:0 auto 16px">
-        <h3 style="margin:0 0 8px">Yenilikler 1.4.7</h3>
-        <img src="img/ok-meydani-harita.webp" alt="Yeni Ok Meydanı bölüm haritası: kısa yay çağı, yol boyunca sandıklar ve 30. bölümde usta karşılaşması" width="1000" height="386" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px;margin:12px 0">
-        <ul>
-          <li>Alp ve Banu: Profil'den okçunu seç, ikisi de yeniden çizildi.</li>
-          <li>Yeni Ok Meydanı herkese açık: çağlar boyunca bölüm haritası, sandıklar, usta karşılaşmaları ve yay güçlendirme.</li>
-          <li>Ok Meydanı daha keskin: okçu nişan alıp yayı geriyor, ok hep aynı yerden çıkıyor, peç direkte dalgalanıyor, Günün Meydanı'nda her isabette puan anında.</li>
-          <li>Nişan yardımı: tek kırmızı iniş noktası.</li>
-          <li>Günlük görevler ve günlük hediye.</li>
-          <li>İki unvan yolu: Bilgi Yolu ve Okçuluk Yolu.</li>
-          <li>Mağaza ve yeni üzerlik sikkesi.</li>
-          <li>Şehrinin havası oyunda: yağmur, kar, sis, fırtına.</li>
-          <li>Yeniden tasarlanan ana menü; Bugün, Görevler ve Haftalık sıralama kareleri.</li>
-          <li>Günün Meydanı ve Haftanın Okçusu sıralamaları, her açılışta taze.</li>
-          <li>Devam et sayacı, İkiye katla düğmesi ve bir joker daha.</li>
-          <li>İlerlemen artık hiçbir yedekte geri gitmez.</li>
+      <div id="kusatma" class="k-gal" role="list">
+        <figure role="listitem"><img src="img/kusatma/burc-hasar.webp" width="480" height="860" loading="lazy" decoding="async" alt="Kuşatma: ok burcun duvarına saplanıyor, taş parçaları ve toz uçuşuyor"><figcaption>Burç hasar alır</figcaption></figure>
+        <figure role="listitem"><img src="img/kusatma/burc-yikiliyor.webp" width="480" height="860" loading="lazy" decoding="async" alt="Kuşatma: burç sallanıp yıkılıyor, okçu karşıdan izliyor"><figcaption>Burç yıkılır</figcaption></figure>
+        <figure role="listitem"><img src="img/kusatma/rekor-tug-sonu.webp" width="480" height="860" loading="lazy" decoding="async" alt="Kuşatma sonu: yıkıntının üstünde altın halka ve parlayan taç, rekor kutlaması"><figcaption>Rekorda altın tuğ</figcaption></figure>
+        <figure role="listitem"><img src="img/kusatma/ok-ucu-elmas.webp" width="480" height="860" loading="lazy" decoding="async" alt="Elmas uçlu ok parıltıyla gökyüzünde, taştan çeliğe, çelikten elmasa güçlenen ok ucu"><figcaption>Taş, çelik, elmas</figcaption></figure>
+      </div>
+
+      <div class="k-map">
+        <figure><img src="img/kusatma/harita-sis.webp" width="540" height="967" loading="lazy" decoding="async" alt="Kuşatma haritası: sis aralanıyor, yolun ucunda yeni bölgenin kalesi görünüyor"><figcaption>Yeni bölge sisin ardından açılır</figcaption></figure>
+        <ul class="k-reg">
+          <li><img src="img/kusatma/bolge-bozkir.webp" width="560" height="312" loading="lazy" decoding="async" alt="Bozkır bölgesi manzarası: uçsuz bucaksız otlak"><span>Bozkır</span></li>
+          <li><img src="img/kusatma/bolge-vadi.webp" width="560" height="312" loading="lazy" decoding="async" alt="Vadi bölgesi manzarası: yeşil vadi, nehir ve köprü"><span>Vadi</span></li>
+          <li><img src="img/kusatma/bolge-dag.webp" width="560" height="312" loading="lazy" decoding="async" alt="Dağ bölgesi manzarası: karlı kayalık geçit ve çam ormanı"><span>Dağ</span></li>
         </ul>
       </div>
 
-      <div class="clips" aria-label="Oyundan kısa kayıtlar">
-        <figure class="clip"><video width="540" height="960" autoplay muted loop playsinline preload="metadata" poster="video/ok-meydani-hit-poster.webp" aria-label="Ok Meydanı: ok hedefe saplanıyor ve puan kazandırıyor"><source src="video/ok-meydani-hit.webm" type="video/webm"><source src="video/ok-meydani-hit.mp4" type="video/mp4"></video></figure>
-        <figure class="clip"><video width="540" height="960" autoplay muted loop playsinline preload="metadata" poster="video/question-correct-score-poster.webp" aria-label="Doğru cevap puan kazandırıyor"><source src="video/question-correct-score.webm" type="video/webm"><source src="video/question-correct-score.mp4" type="video/mp4"></video></figure>
-        <figure class="clip"><video width="540" height="960" autoplay muted loop playsinline preload="metadata" poster="video/alp-banu-profile-start-poster.webp" aria-label="Profil'de Alp ya da Banu seçip oyuna başlamak"><source src="video/alp-banu-profile-start.webm" type="video/webm"><source src="video/alp-banu-profile-start.mp4" type="video/mp4"></video></figure>
+      <div id="kale-dusus" class="y-news" style="margin:24px 0 8px">
+        <h3 style="margin:0 0 8px">Kale düşünce sahne senin</h3>
+        <p>Son burcu yıkınca kalenin çöküşü kısa bir sahneyle oynar. Kadın okçuyu seçtiysen sahnede Banu var.</p>
+        <div class="clips two" aria-label="Kale zaferinden kısa kayıtlar">
+          <figure class="clip"><video width="540" height="960" autoplay muted loop playsinline preload="metadata" poster="video/kale-dusus-alp-poster.webp" aria-label="Kale yıkılıyor, Alp kollarını havaya kaldırıyor"><source src="video/kale-dusus-alp.webm" type="video/webm"><source src="video/kale-dusus-alp.mp4" type="video/mp4"></video></figure>
+          <figure class="clip"><video width="540" height="960" autoplay muted loop playsinline preload="metadata" poster="video/kale-dusus-banu-poster.webp" aria-label="Kale yıkılıyor, Banu kollarını havaya kaldırıyor"><source src="video/kale-dusus-banu.webm" type="video/webm"><source src="video/kale-dusus-banu.mp4" type="video/mp4"></video></figure>
+        </div>
+        <ul>
+          <li>Kuşatma görsel anlatıyor: burçta hasar, yıkılış, uçan sikkeler, rekorda altın tuğ.</li>
+          <li>Her bölgenin haritası ve sisli girişi var.</li>
+          <li>Ok ucu taştan çeliğe, çelikten elmasa güçlenir, parıltıyla.</li>
+          <li>Joker kırılarak gider.</li>
+          <li>Günlük sandık geldi.</li>
+          <li>Menü ve mağaza simgelerle daha sade.</li>
+        </ul>
       </div>
 
       <div id="alp-banu" class="y-chars">

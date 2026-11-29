@@ -813,3 +813,14 @@ details[open]>summary .gx-chev{transform:rotate(-135deg);margin-top:6px}
 .gx-about>div{flex:2 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px}
 .gx .gx-about h2{font:800 clamp(28px,3.8vw,40px)/1.05 'Baloo 2',sans-serif}
 .gx-about img{flex:1 1 220px;min-width:0;max-width:min(100%,300px);height:auto;display:block;border-radius:20px;margin:0 auto}
+/* 1.6.1 Kuşatma görselleri */
+.k-gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.k-gal figure,.k-map figure{margin:0;display:grid;gap:8px;justify-items:center;font:700 13px/1.2 'Figtree',sans-serif;text-align:center}
+.k-gal img{width:100%;height:auto;aspect-ratio:480/860;object-fit:cover;border-radius:18px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.k-map{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;align-items:center;margin:0 0 28px}
+.k-map img{width:100%;height:auto;border-radius:18px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.k-reg{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.k-reg li{display:grid;grid-template-columns:minmax(0,200px) auto;gap:12px;align-items:center;font:700 15px/1 'Figtree',sans-serif}
+.clips.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px}
+.clips.two .clip:nth-child(3){grid-column:auto;max-width:none}
+@media (max-width:640px){.k-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.k-map{grid-template-columns:1fr}.k-map figure{max-width:260px;margin:0 auto}.k-reg li{grid-template-columns:minmax(0,160px) auto}}

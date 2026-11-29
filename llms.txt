@@ -18,6 +18,13 @@
 - Nefes: yay tam gerilince zaman kısa bir an yavaşlar, uzun tutulursa kol yorulur.
 - Vurulan testiler devrilir, kırılır ve puan getirir. İnternetsiz oynanır.
 
+## 1.6.1 ile gelenler (Kuşatma görsel anlatıyor)
+- Kuşatma modunda hikâyeyi yazı değil görüntü anlatır: burçta hasar, yıkılış animasyonu, uçan sikkeler, rekorda altın tuğ.
+- Her bölgenin sahne görseli ve sisli giriş haritası var.
+- Kale zaferinde kısa sahne: Alp, kadın okçu seçildiyse Banu.
+- Ok ucu taştan çeliğe, çelikten elmasa güçlenir, parıltıyla.
+- Kırılan jokerler, günlük sandık, simgeli daha sade menü ve mağaza.
+
 ## 1.4.7 ile gelenler
 - Yeni Ok Meydanı herkese açık: çağlar boyunca bölüm haritası, sandıklar, usta karşılaşmaları ve yay güçlendirme.
 - Alp ve Banu: Profil'den iki okçudan birini seçersin.
