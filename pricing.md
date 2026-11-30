@@ -7,6 +7,6 @@
   - Demirci Ateşi: 29,99 TL. Ok Meydanı'nda sonraki 10 bölüm için x2 güç ve x1,5 üzerlik.
   - Türkiye dışında fiyat mağazanın yerel fiyatıdır.
 - Reklam: Google AdMob ödüllü reklamları, yalnızca oyuncu seçince (oyun sonunda "Devam et" ile +1 can, soru öncesi %50 Joker). Zorunlu tam ekran reklam yok.
-- İçerik: 8 alanda 1.400'den fazla Türkçe soru, iki mod (Bil At bilgi yarışması ve Ok Meydanı 3D okçuluk), haftalık ve tüm zamanlar sıralaması, hesap gerekmez
+- İçerik: Kuşatma ana oyunu; menüde Bil At bilgi yarışması ve Ok Meydanı 3D okçuluk; 16 alanda 4.500'den fazla Türkçe soru, haftalık ve tüm zamanlar sıralaması, hesap gerekmez
 
 Platform: Android (Google Play) ve iPhone (App Store).

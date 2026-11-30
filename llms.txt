@@ -1,8 +1,13 @@
 # Bil At! (BilAt)
 
-> Bil At! Oku At, Soruyu Bil: dönen hedef tahtasına ok attığın ücretsiz, Türkçe bir mobil bilgi yarışması oyunu. Vurduğun sayı (1-12) sorunun zorluğunu seçer. Steadyline Labs yapımı.
+> Bil At! Oku At, Soruyu Bil: Kuşatma haritasında burçlara ok atıp soruyu bilerek kaleleri düşürdüğün ücretsiz, Türkçe bir mobil okçuluk ve bilgi yarışması oyunu. Menüde ayrıca Bil At bilgi yarışması ve Ok Meydanı 3D okçuluk var. Steadyline Labs yapımı.
 
-## Nasıl oynanır
+## Kuşatma (ana ekran)
+- Açılışta dil seçilir, ardından Kuşatma girişi gelir. Ana ekran herkes için Kuşatma haritasıdır.
+- Oyna ya da Kaleye saldır: burca ok atarsın, soruyu bilirsin, burç yıkılır. Son burç düşünce kale çöker, kısa bir sahne oynar ve harita bölge bölge ilerler.
+- Haritanın sağ üstündeki menü düğmesi ana menüyü açar: Bil At bilgi yarışması (devam ya da yeni oyun), Ok Meydanı, sıralama, mağaza, Bugün ve unvanlar.
+
+## Bil At (menüdeki bilgi yarışması)
 - Parmağını yay gibi geri çekip bırakırsın, ok dönen ve sallanan tahtaya uçar.
 - Tahtada 1-12 arası dilimler var: 1-4 kolay, 5-8 orta, 9-12 zor soru getirir.
 - Her soruda 20 saniye ve dört şık var; doğru cevap sayı × 10 puan getirir.
@@ -11,22 +16,20 @@
 - Bonus hedefler: sorular arasında tahta ile okçu arasından ara sıra bir hedef süzülür; vurulursa ok harcanmaz. Balon +1 ok, fener sıradaki soruya x2 puan; testi (+3 üzerlik) ve uçurtma (%50 Joker) yakında. Iska ek ceza getirmez, bonus puanları sıralamada sayılır.
 - İsteğe bağlı ödüllü reklamla %50 Joker (iki yanlış şık gider) ve oyun sonunda Devam et (+1 can).
 
-## Ok Meydanı (1.3.0 ile gelen ikinci mod)
-- Ana menüde iki mod var: Bilgi yarışı (soru cevaplı Bil At) ve 3D Okçuluk (Ok Meydanı).
+## Ok Meydanı (menüdeki haftalık 3D okçuluk)
 - Ok Meydanı: bozkırda 3D okçuluk meydanı, soru yok, 3 tur, her turda 10 ok. 1. tur Sabit hedefler (testi kulesi, kabak, puta; rüzgâr yok), 2. tur Sallanan hedefler (asılı testiler, kayan kızak, fenerler, uzak puta; sert rüzgâr), 3. tur Uçan tabaklar (tabaklar ve testiler oklar bitene kadar uçar; hafif rüzgâr). Gündüz ve gece.
 - Kamera okçunun arkasında, yay gerilince yakınlaşır; nişan ok ucuyla alınır; rüzgâr yaydaki püskülden okunur.
 - Nefes: yay tam gerilince zaman kısa bir an yavaşlar, uzun tutulursa kol yorulur.
 - Vurulan testiler devrilir, kırılır ve puan getirir. İnternetsiz oynanır.
 
 ## 1.6.1 ile gelenler (Kuşatma görsel anlatıyor)
-- Kuşatma modunda hikâyeyi yazı değil görüntü anlatır: burçta hasar, yıkılış animasyonu, uçan sikkeler, rekorda altın tuğ.
+- Kuşatma modunda hikâyeyi yazı değil görüntü anlatır: burçta hasar, yıkılış animasyonu, uçan sikkeler.
 - Her bölgenin sahne görseli ve sisli giriş haritası var.
 - Kale zaferinde kısa sahne: Alp, kadın okçu seçildiyse Banu.
 - Ok ucu taştan çeliğe, çelikten elmasa güçlenir, parıltıyla.
 - Kırılan jokerler, günlük sandık, simgeli daha sade menü ve mağaza.
 
 ## 1.4.7 ile gelenler
-- Yeni Ok Meydanı herkese açık: çağlar boyunca bölüm haritası, sandıklar, usta karşılaşmaları ve yay güçlendirme.
 - Alp ve Banu: Profil'den iki okçudan birini seçersin.
 - Günlük görevler (her gün üç yeni görev, gece yarısı yenilenir) ve 7 günlük seriyle günlük hediye; ödül üzerlik, oyunun içindeki jeton.
 - Unvanlar: iki yol, her biri 12 basamak. Bilgi Yolu'nda her doğru cevap, Okçuluk Yolu'nda Ok Meydanı'ndaki her isabet 1 adım. Bazı Bilgi Yolu unvanları oyun eşyalarını açar. Rozetler toplanır.
@@ -34,8 +37,8 @@
 - Şehir havası: Ayarlar > Şehir havası'ndan isteğe bağlı açılır; oyun yaklaşık konum izni ister ve ilini bulur, izin vermezsen ilini listeden seçersin. Ok Meydanı'nın havası o ilin gerçek havasıyla değişir (yağmur, kar, bulut, sis, fırtına). Konum yalnızca il bulmak için cihazda kullanılır, saklanmaz, bize gönderilmez. Varsayılan kapalı.
 
 ## Temel bilgiler
-- Dil: sadece Türkçe.
-- İçerik: 8 açık alan (Genel Kültür, Tarih, Coğrafya, Bilim, Sinema ve Dizi, Dil ve Deyimler, Spor, Yemek ve Mutfak), toplam 1.400'den fazla soru. Yeni alanlar sonraki sürümlerde açılacak.
+- Dil: oyun Türkçe, İngilizce, Almanca ve İspanyolca oynanabilir; bu site Türkçe.
+- İçerik: 16 alan (Genel Kültür, Tarih, Coğrafya, Bilim, Uzay, Doğa ve Hayvanlar, Sağlık, Teknoloji, Edebiyat, Dil ve Deyimler, Sanat ve Mimari, Müzik, Sinema ve Dizi, Spor, Yemek ve Mutfak, Mitoloji ve Efsaneler), Türkçe havuzda 4.500'den fazla soru.
 - Sıralama: haftalık (pazartesi 00:00 TSİ sıfırlanır) ve tüm zamanlar; ayrı hesap açmak gerekmez, takma ad yeter; Android'de Google Play Oyunlar açıksa takma ad ve skorlar ona bağlanır, telefon değişse de kalır.
 - Gökyüzü teması cihaz saatine göre değişir: gündüz, gün batımı, gece.
 - Çevrimdışı oynanır; çevrimdışı skor bağlantı gelince sıralamaya gönderilir.
@@ -44,7 +47,7 @@
 - Gizlilik: Google AdMob (Android'de reklam kimliği ve gerekli bölgelerde Google onay penceresi; iOS'ta izleme yok, kişiselleştirilmemiş reklam), Firebase Analytics, Crashlytics, anonim Firebase kimliği, Android'de Google Play Oyunlar açıksa Play Oyunlar oyuncu kimliği (ad ve skorları cihazlar arasında korumak için) ve sıralama için takma ad + skor. Ayrıntılar gizlilik sayfasında.
 
 ## Sayfalar
-- https://bilat.app/ : Bil At! Bilgi yarışması ve 3D okçuluk · Ücretsiz (iki mod: https://bilat.app/#modlar, nasıl oynanır: https://bilat.app/#nasil-bilat ve https://bilat.app/#nasil-ok-meydani)
+- https://bilat.app/ : Bil At! Kuşatma, bilgi yarışması ve okçuluk · Ücretsiz (Kuşatma: https://bilat.app/#yeni, menüdeki modlar: https://bilat.app/#modlar, nasıl oynanır: https://bilat.app/#nasil-kusatma, https://bilat.app/#nasil-bilat ve https://bilat.app/#nasil-ok-meydani)
 - https://bilat.app/bilgi-yarismasi-okculuk-oyunu/ : Türkçe bilgi yarışması ve 3D okçuluk oyunu: nasıl oynanır, Ok Meydanı, Alp ve Banu, joker, unvanlar, SSS
 - https://bilat.app/turk-okculugu-ok-meydani/ : Türk okçuluğu, kemankeşlik ve İstanbul Okmeydanı kısa tarihi (kaynaklı); Bil At!'ın Ok Meydanı modu
 - https://bilat.app/genel-kultur-sorulari/ : Cevaplı 40 genel kültür, tarih, coğrafya, bilim sorusu ve atasözü tamamlama; 10 soruluk mini bilgi yarışması, kaynaklı açıklamalar
