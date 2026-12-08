@@ -59,3 +59,13 @@
 ## İletişim
 destek@bilat.app
 WhatsApp: sitedeki WhatsApp bağlantısı (https://bilat.app)
+
+## English (/en/)
+> Bil At: Trivia & Archery is a free mobile archery game with trivia, by Steadyline Labs. The Siege map has you shoot towers and take castles; the menu also has weekly 3D archery (Archery Field) and the Bil At trivia quiz.
+- Interface languages: English, German, Spanish and Turkish. The trivia quiz questions (4,500+ in 16 categories) are currently Turkish only, so outside Turkish the game plays as archery (Siege and Archery Field).
+- Free, supported by ads (rewarded ads are optional), optional in-app purchases, plays offline, no account needed. Android (Google Play) and iPhone (App Store).
+- https://bilat.app/en/ : English home page: Siege, Archery Field, daily tasks and gift, titles, how to play, FAQ
+- https://bilat.app/en/privacy/ : Privacy policy (English)
+- Google Play (English): https://play.google.com/store/apps/details?id=com.steadylinelabs.bilat&hl=en
+- App Store (English): https://apps.apple.com/us/app/bil-at-trivia-archery/id6821452285
+- Support: destek@bilat.app

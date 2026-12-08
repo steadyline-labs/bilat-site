@@ -1,7 +1,8 @@
 /* Tema seçimi: ?tema=a|b|c|saat > kayıtlı tercih > koyu mod ise gece > saate göre (oyundaki gibi). Senkron yüklenir, ilk boyamadan önce çalışır. */
 (function () {
   var KEY = 'bilat-tema', root = document.documentElement;
-  var NAMES = { a: 'Gün batımı', b: 'Gündüz', c: 'Gece' };
+  var EN = document.documentElement.lang === 'en';
+  var NAMES = EN ? { a: 'Sunset', b: 'Day', c: 'Night' } : { a: 'Gün batımı', b: 'Gündüz', c: 'Gece' };
   var darkQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function byHour() { var h = new Date().getHours(); return (h >= 6 && h < 8) || (h >= 17 && h < 20) ? 'a' : (h >= 8 && h < 17) ? 'b' : 'c'; }
   // Otomatik: cihaz koyu moddaysa gece, değilse saate göre
@@ -25,10 +26,10 @@
     function sync() {
       var cur = root.getAttribute('data-tema-tercih'), now = NAMES[root.getAttribute('data-theme')];
       btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-tema') === cur)); });
-      var label = cur === 'saat' ? 'Otomatik' : NAMES[cur];
+      var label = cur === 'saat' ? (EN ? 'Auto' : 'Otomatik') : NAMES[cur];
       document.querySelectorAll('.sky-name').forEach(function (n) { n.textContent = label; });
       document.querySelectorAll('.sky-now').forEach(function (n) { n.textContent = now; });
-      if (toggle) toggle.setAttribute('aria-label', 'Gökyüzü teması: ' + label + (cur === 'saat' ? ', şu an ' + now : ''));
+      if (toggle) toggle.setAttribute('aria-label', (EN ? 'Sky theme: ' : 'Gökyüzü teması: ') + label + (cur === 'saat' ? (EN ? ', now ' : ', şu an ') + now : ''));
     }
     function open(v) {
       if (!menu) return;
