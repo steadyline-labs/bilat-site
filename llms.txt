@@ -37,7 +37,7 @@
 - Şehir havası: Ayarlar > Şehir havası'ndan isteğe bağlı açılır; oyun yaklaşık konum izni ister ve ilini bulur, izin vermezsen ilini listeden seçersin. Ok Meydanı'nın havası o ilin gerçek havasıyla değişir (yağmur, kar, bulut, sis, fırtına). Konum yalnızca il bulmak için cihazda kullanılır, saklanmaz, bize gönderilmez. Varsayılan kapalı.
 
 ## Temel bilgiler
-- Dil: oyun Türkçe, İngilizce, Almanca ve İspanyolca oynanabilir; bu site Türkçe.
+- Dil: oyun Türkçe, İngilizce, Almanca ve İspanyolca oynanabilir; bu site Türkçe ve İngilizce (https://bilat.app/en/).
 - İçerik: 16 alan (Genel Kültür, Tarih, Coğrafya, Bilim, Uzay, Doğa ve Hayvanlar, Sağlık, Teknoloji, Edebiyat, Dil ve Deyimler, Sanat ve Mimari, Müzik, Sinema ve Dizi, Spor, Yemek ve Mutfak, Mitoloji ve Efsaneler), Türkçe havuzda 4.500'den fazla soru.
 - Sıralama: haftalık (pazartesi 00:00 TSİ sıfırlanır) ve tüm zamanlar; ayrı hesap açmak gerekmez, takma ad yeter; Android'de Google Play Oyunlar açıksa takma ad ve skorlar ona bağlanır, telefon değişse de kalır.
 - Gökyüzü teması cihaz saatine göre değişir: gündüz, gün batımı, gece.
@@ -54,7 +54,7 @@
 - https://bilat.app/gizlilik/ : Gizlilik politikası · Bil At!
 - https://bilat.app/pricing.md : fiyatlandırma özeti
 - Google Play: https://play.google.com/store/apps/details?id=com.steadylinelabs.bilat
-- App Store: https://apps.apple.com/tr/app/bil-at-bilgi-yar%C4%B1%C5%9Fmas%C4%B1/id6821452285
+- App Store: https://apps.apple.com/tr/app/bil-at-trivia-archery/id6821452285
 
 ## İletişim
 destek@bilat.app
